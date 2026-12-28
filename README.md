@@ -2,7 +2,7 @@
 
 ---
 
-# 🎬 Laurent - Lecteur Vidéo Interactif
+# 🎬 DalHo - Lecteur Vidéo Interactif
 
 > Un lecteur vidéo YouTube transformé en une expérience interactive, avec navigation par chapitres, formulaires dynamiques et intégration Google Sheets, le tout sans backend.
 
