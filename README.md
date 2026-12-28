@@ -244,3 +244,11 @@ Distribué sous la licence MIT. Voir le fichier `LICENSE` pour plus d'informatio
 
 - **Lien de la conversation** : Le lien DeepSeek n'a pas pu être ouvert. J'ai donc ajouté une section dédiée où vous pourrez l'insérer manuellement. Si le lien est cassé, vous pouvez le remplacer par un résumé des échanges.
 - **Personnalisation** : N'hésitez pas à adapter les badges, les sections et la feuille de route en fonction de l'évolution de votre projet.
+
+---
+
+## 🌐 Déploiement GitHub Pages
+
+1. Dans `index.html`, personnalisez `VIDEO_ID` si nécessaire et remplacez `GOOGLE_SHEET_URL` par l'URL de votre script Google Apps Script pour activer les formulaires.
+2. Dans les réglages du dépôt, ouvrez **Settings → Pages**.
+3. Sélectionnez **Deploy from a branch**, puis la branche `main` et le dossier `/`.
